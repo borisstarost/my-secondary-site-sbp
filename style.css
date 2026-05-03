@@ -1,0 +1,42 @@
+body {
+    background-image: url("fon.jpg");
+    background-size:110px;
+    background-position: center;
+}
+header {
+    border: 5px solid #093a2e;
+    width: 90%;
+    background-color: white;
+    margin: 20px auto; /* центр */
+    padding: 15px;
+    border-radius: 50px;
+    text-align: center;
+}
+
+/* ЛЕВЫЙ БЛОК (Бажаю успіхів) */
+#leftblock {
+    border: 3px solid white;
+    width: 300px;
+    background-color: white;
+    margin: 20px auto; /* центр */
+    padding: 15px;
+    border-radius: 30px;
+    text-align: center;
+}
+#infopadge {
+    border: 3px solid #00008B;
+    width: 60%;
+    background-color: white;
+    margin: 20px auto; 
+    padding: 15px;
+    border-radius: 30px;
+}
+
+footer {
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 20px;
+    background: white;
+    text-align: center;
+}
